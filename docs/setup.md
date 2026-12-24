@@ -1,1 +1,1 @@
-Setup guide.
+Setup guide for the report tool.
